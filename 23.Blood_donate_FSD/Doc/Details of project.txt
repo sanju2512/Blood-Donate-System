@@ -1,0 +1,6 @@
+54.Blood Donation Platform
+
+Blood Donation Platform
+• Task 1 (Frontend with React.js): Build donor registration and search interface.
+• Task 2 (MongoDB): Store donor details, blood group, and donation logs.
+• Task 3 (Spring Boot): Develop services for matching donors with requests.
